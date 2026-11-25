@@ -1,0 +1,36 @@
+div {
+   
+   background-color: red;
+   color: yellow;
+
+   }
+
+   .fondo-verde{
+    
+    background-color: green;
+    color: white;
+   }
+
+   #nuevap {
+background-color: rgb(125, 16, 139);
+    color: white;
+
+   }
+
+   .altura-anchura{
+width: 100px;
+   height: 100px;
+   }
+
+   p:hover {
+
+    background-color: yellow;
+    color: black;
+    height: 50;
+    width: 50;
+   }
+
+   .fondo-verde:hover{
+    background-color: salmon;
+    color: lightgoldenrodyellow;
+   }
