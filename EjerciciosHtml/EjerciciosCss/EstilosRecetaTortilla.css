@@ -1,0 +1,36 @@
+.receta h1{
+
+    background-color:blue;
+
+}
+
+.receta h2{
+
+    background-color:rgb(250, 1, 1, 0.5);
+
+
+
+}
+
+.p{
+
+    font-family: roboto;
+
+    
+    font-size: 100px;
+    text-align: center;
+    font-weight: bold;
+
+}
+
+.ingredientes {
+
+    text-transform: italic;
+    text-shadow: 2px 2px 5px rgb(255, 0, 0);
+}
+
+.preparacion {
+
+    text-transform: uppercase;
+    text-shadow: 2px 2px 5px rgb(0, 0, 255, 0.5);
+}
