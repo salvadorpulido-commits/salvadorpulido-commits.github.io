@@ -1,0 +1,64 @@
+ .contenedor {
+            height: 200%;
+            background-color: #eee;
+
+        }
+
+        .bloque {
+
+            background-color: salmon;
+            max-width: 400px;
+            height: 30%;
+            width: 50%;
+        }
+
+        .linea {
+
+            background-color: gold;
+            width: 300px;
+        }
+
+        .linea-bloque {
+            display: inline-block;
+            background-color: lightgreen;
+            width: 220px;
+            min-height: 40px;
+            /* Centra el texto verticalmente */
+        }
+
+div {
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+            padding: 10px;
+        }
+
+        #div1 {
+            border-left: solid blue 2px;
+            border-top: dashed green 2px;
+            border-right: dotted red 2px;
+            border-bottom: solid black 2px;
+            box-shadow: -5px 5px 8px 0px grey
+        }
+
+        #div2 {
+            border: solid teal 2px;
+            border-radius: 10px;
+        }
+
+        #contenedor {
+            border: solid red 2px;
+            display: inline-block;
+        }
+
+        .divmargin {
+            width: 100px;
+            height: 100px;  
+            margin: 20px;
+            padding: 20px;
+            border: solid green 2px;
+        }
+
+        span {
+            background-color: lightblue;
+            color: white;        }

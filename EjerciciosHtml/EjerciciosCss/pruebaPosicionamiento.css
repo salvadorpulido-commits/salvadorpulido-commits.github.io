@@ -1,0 +1,15 @@
+div {
+    padding: 40px 20px;
+    background-color: lightblue;
+    color: black;
+    display: inline-block;      
+
+}
+
+#divRelative {
+    position: relative;
+    top: 20px;
+    left: 20px;
+    background-color: lightgreen;
+        
+}
