@@ -1,0 +1,88 @@
+       #parrafos {
+            border-bottom: 1px solid black;
+        }
+
+        .p1 {
+            font-style: italic;
+            text-align: right;
+        }
+
+        .p2 {
+            text-transform: uppercase;
+            text-decoration: line-through;
+        }
+
+        .p3 {
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 120%;
+        }
+
+        .p4 {
+            font-weight: bold;
+            text-shadow: 2px 2px 4px green;
+        }
+
+        #bloques {
+            margin-top: 10px;
+            display: flex;
+        }
+
+        .div1,
+        .div2,
+        .div3 {
+            height: 200px;
+            width: 400px;
+            border-radius: 5px;
+        }
+
+        .div1 a,
+        .div2 a {
+            color: white;
+            height: 50px;
+            width: 100px;
+        }
+
+        .div1 {
+            background-color: #cae281;
+        }
+
+        .div2 a {
+            display: block;
+        }
+
+        .div1 a {
+            display: inline-block;
+        }
+
+        .div2 {
+            background-color: #87ecd5;
+        }
+
+        .div3 {
+            background-color: #d76dec;
+        }
+
+        
+
+        .ablue {
+            background-color: blue;
+        }
+
+        .ared {
+            background-color: red;
+        }
+
+        .agreen {
+            background-color: green;
+        }
+
+        .linkvacio {
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+        }
+
+        .linkvacio:hover {
+            font-weight: bold;
+            color: #0c030e;
+        }
