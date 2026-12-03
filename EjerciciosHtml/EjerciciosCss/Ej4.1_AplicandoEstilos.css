@@ -24,7 +24,7 @@
 
         #bloques {
             margin-top: 10px;
-            display: flex;
+            display:flex;
         }
 
         .div1,
@@ -84,5 +84,5 @@
 
         .linkvacio:hover {
             font-weight: bold;
-            color: #0c030e;
+            color: #0b030d;
         }
