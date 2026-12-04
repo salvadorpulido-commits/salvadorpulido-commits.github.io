@@ -4,32 +4,36 @@ body {
         }
 
         /* Estilo general de los bloques */
+
         .bloque {
             width: 200px;    /* ancho fijo */
             height: 200px;   /* alto fijo */
-            margin: 10px auto;    /* centrado con margen */
+            margin: 0px auto;    /* centrado con margen */
             background-size: 50px 50px; /* tamaño de la imagen de fondo */
         }
 
         /* 1. Fondo centrado sin repetir */
+
         .b1 {
-            border: 3px solid red;
+            border: 3px solid rgb(140, 0, 255);
             background-image: url("../../img/r&s.jpg");
             background-repeat: no-repeat;
             background-position: center center;
         }
 
         /* 2. Fondo repetido horizontalmente, abajo */
+
         .b2 {
-            border: 3px dashed blue;
+            border: 3px dashed rgb(255, 0, 0);
             background-image: url("../../img/r&s.jpg");
             background-repeat: repeat-x;  /* repetir horizontalmente */
             background-position: bottom;  /* posición abajo */
         }
 
         /* 3. Fondo repetido verticalmente, derecha */
+        
         .b3 {
-            border: 3px dotted green;
+            border: 3px dotted rgb(136, 255, 0);
             background-image: url("../../img/r&s.jpg");
             background-repeat: repeat-y;
             background-position: right;
