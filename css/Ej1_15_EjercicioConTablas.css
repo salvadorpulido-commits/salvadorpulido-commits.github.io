@@ -2,7 +2,7 @@
 
     width: 50%;
     margin: 0% auto;
-    border: 1px;
+    border-collapse: collapse;
 
 }
 
@@ -12,10 +12,28 @@
     padding: 10px;
 }
 
-tabla_div {
+.tabla_div {
 
     display: table;
+    width: 50%;
+    margin: 0% auto;
+    border-collapse: collapse;
     
+
+}
+
+.fila {
+
+    display: table-row;
+
+}
+
+.celda_div {
+
+    display: table-cell;
+    border: 1px solid black;
+    padding: 10px;
+
 
 }
 
