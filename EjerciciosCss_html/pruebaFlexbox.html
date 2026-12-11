@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbot</title>
+
+
+    <style>
+        .container {
+            display: flex;
+            align-items: center;
+            flex-direction: column-reverse;
+            border: 2px solid blue;
+        }
+
+        .container2 {
+            display: flex;
+            align-items: flex-start;
+            flex-direction: column-start;
+            border: 2px solid rgb(255, 115, 0);
+        }
+
+        .item {
+            border: 1px solid green;
+            align-self: flex-end;
+        }
+
+        .item2 {
+
+            border:1px solid black;
+            align-self: center;
+
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="item">Elemento 1</div>
+        <div class="item">Elemento 2</div>
+        <div class="item">Elemento 3</div>
+    </div>
+<br>
+    <div class="container2">
+        <div class="item2">Elemento 1</div>
+        <div class="item2">Elemento 2</div>
+        <div class="item2">Elemento 3</div>
+    </div>
+<br>
+<div class="container3">
+        <div class="item">Elemento 1</div>
+        <div class="item">Elemento 2</div>
+        <div class="item">Elemento 3</div>
+    </div>
+
+</body>
+
+</html>
