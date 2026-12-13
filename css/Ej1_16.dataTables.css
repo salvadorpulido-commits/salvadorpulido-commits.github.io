@@ -1,0 +1,25 @@
+#titulo {
+
+    text-align: center;
+    background-color: aqua;
+
+}
+
+table.dataTable thead th {
+    background-color: #1f4e79;
+    color: white;
+}
+
+table.dataTable tbody tr:hover {
+    background-color: #e58135;
+}
+
+table.dataTable tbody td {
+    padding: 12px;
+}
+
+#miTablaEjemplo  {
+
+    background-color: aqua;
+
+}
