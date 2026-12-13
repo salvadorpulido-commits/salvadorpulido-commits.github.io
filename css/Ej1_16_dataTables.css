@@ -1,8 +1,6 @@
 #titulo {
-
     text-align: center;
     background-color: aqua;
-
 }
 
 table.dataTable thead th {
@@ -10,16 +8,17 @@ table.dataTable thead th {
     color: white;
 }
 
+table.dataTable tbody tr {
+    background-color: aqua;
+    border-color: black;
+}
+
 table.dataTable tbody tr:hover {
     background-color: #e58135;
 }
 
 table.dataTable tbody td {
-    padding: 12px;
-}
-
-#miTablaEjemplo  {
-
-    background-color: aqua;
-
+    padding: 10px;
+   
+    
 }
