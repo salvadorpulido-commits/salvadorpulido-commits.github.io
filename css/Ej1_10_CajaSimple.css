@@ -1,0 +1,11 @@
+.caja {
+
+    box-sizing: border-box;
+    max-width: 500px;
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 8px;
+    background-color: orange;
+    box-shadow: 4px 4px 8px rgb(0, 0, 0, 0.5);
+}
