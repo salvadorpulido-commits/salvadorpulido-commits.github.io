@@ -34,6 +34,7 @@
 .contenedor-tarjetas {
 
     display: flex;
+    justify-content: center;
     gap: 20px;
     padding: 30px;
 }
@@ -41,6 +42,7 @@
 .tarjeta {
     display: flex;
     flex-direction: column;
+    flex: 1 1 250px;
     align-items: center;
     justify-content: space-between;
     border-radius: 12px;
