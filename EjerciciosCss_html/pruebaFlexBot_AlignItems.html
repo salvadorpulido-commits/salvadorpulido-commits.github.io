@@ -6,66 +6,150 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <title>FlexBoxAlign</title>
+
     <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding-bottom: 40px;
+        }
+
+        h2 {
+            margin: 30px 20px 10px;
+        }
+
+        /* 1. ALIGN-SELF: alineación individual en el eje cruzado*/
+
         .container {
             display: flex;
             align-items: center;
-            
-            /* Valor general para los elementos */
+            /* Valor general para todos los elementos (eje cruzado = vertical) */
 
+            height: 200px;
+            /* IMPORTANTE: sin altura el contenedor mide lo que miden sus hijos
+               y no hay espacio vertical para alinear nada */
+
+            gap: 10px;
+            /* Separación entre los elementos */
+
+            margin: 0 20px;
+            padding: 10px;
+            border: 2px solid #333;
+            background-color: #eeeeee;
+        }
+
+        .item {
+            width: 80px;
+            padding: 10px;
+            color: white;
+            font-weight: bold;
+            /* Sin "height": así el stretch del item 4 puede estirarlo */
         }
 
         .item1 {
-
             align-self: flex-start;
             /* Alinea este elemento en la parte superior. */
+            background-color: #2e75b6;
         }
 
         .item2 {
             align-self: flex-end;
             /* Alinea este elemento en la parte inferior */
+            background-color: #e74c3c;
         }
 
         .item3 {
             align-self: center;
             /* Alinea este elemento en el centro */
+            background-color: #f39c12;
         }
 
         .item4 {
             align-self: stretch;
             /* Estira este elemento verticalmente */
+            background-color: #8e44ad;
         }
 
         .item5 {
             align-self: auto;
-            /* Usa el especificado en el contenedor */
+            /* Usa el especificado en el contenedor (aquí: center) */
+            background-color: #7f8c8d;
         }
 
+        /* 
+           2. NAVBAR: tres enlaces distribuidos uniformemente y centrados verticalmente    */
 
         .navbar {
-
             display: flex;
-            justify-content: space-between;
+            justify-content: space-around;
+            /* Espacio alrededor de cada enlace (eje principal = horizontal) */
+
             align-items: center;
-            padding: 15px 30px;
-            background-color: #84b1db;
+            /* Centrados en vertical (eje cruzado) */
+
+            background-color: #007bff;
+            padding: 1rem;
         }
 
         .navbar a {
-
             color: white;
             text-decoration: none;
-
+            /* Quita el subrayado de los enlaces */
         }
 
-        .menu {
+        /* 3. Barra con título a la izquierda y menú a la derecha (con space-between) */
 
+        .barra {
             display: flex;
-            justify-content: space-around;
+            justify-content: space-between;
+            /* El título pegado a la izquierda y el menú a la derecha */
+
             align-items: center;
             padding: 15px 30px;
             background-color: #84b1db;
+        }
 
+        .barra a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .menu {
+            display: flex;
+            /* El <nav> también es un contenedor flex para poder usar gap */
+
+            gap: 15px;
+            /* Separación entre los tres enlaces */
+        }
+
+        /* 4. FLEX-WRAP y GAP: los elementos saltan de línea */
+
+        .tags-container {
+            display: flex;
+            flex-wrap: wrap;
+            /* Si no caben en la línea, pasan a la siguiente
+               (por defecto es nowrap: todos en una línea, encogiéndose) */
+
+            gap: 10px;
+            /* Separación entre filas y entre columnas */
+
+            width: 280px;
+            /* Ancho pequeño a propósito, para que se vea el salto de línea */
+
+            margin: 0 20px;
+            padding: 12px;
+            border: 2px dotted #0c2957;
+            background-color: #eff6ff;
+            border-radius: 8px;
+        }
+
+        .tag {
+            background-color: #2563eb;
+            color: white;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
         }
     </style>
 
@@ -73,17 +157,8 @@
 
 <body>
 
-
-
-    </header>
-
-    <div class="navbar">Navegacion</div>
-    <nav class="menu">
-        <a href="#">Inicio</a>
-        <a href="#">Servicios</a>
-        <a href="#">Contacto</a>
-    </nav>
-
+    <!-- 1. align-self -->
+    <h2>1. align-self</h2>
     <div class="container">
         <div class="item item1">1</div>
         <div class="item item2">2</div>
@@ -92,9 +167,33 @@
         <div class="item item5">5</div>
     </div>
 
+    <!-- 2. Navbar del ejercicio -->
+    <h2>2. Navbar con space-around</h2>
+    <nav class="navbar">
+        <a href="#">Inicio</a>
+        <a href="#">Sobre mí</a>
+        <a href="#">Contacto</a>
+    </nav>
 
+    <!-- 3. Título + menú -->
+    <h2>3. Título a la izquierda y menú a la derecha</h2>
+    <header class="barra">
+        <div class="titulo">Navegación</div>
+        <nav class="menu">
+            <a href="#">Inicio</a>
+            <a href="#">Servicios</a>
+            <a href="#">Contacto</a>
+        </nav>
+    </header>
 
-
+    <!-- 4. flex-wrap -->
+    <h2>4. flex-wrap y gap</h2>
+    <div class="tags-container">
+        <span class="tag">Cosa 1</span>
+        <span class="tag">Cosa 2</span>
+        <span class="tag">Cosa 3</span>
+        <span class="tag">Cosa 4</span>
+    </div>
 
 </body>
 
