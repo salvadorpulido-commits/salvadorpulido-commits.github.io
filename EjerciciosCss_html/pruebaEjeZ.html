@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejemplo de Eje Z y z-index</title>
+  <style>
+    .contenedor {
+      position: relative;
+      width: 300px;
+      height: 300px;
+      background-color: #f0f0f0;
+      border: 2px dashed #ccc;
+    }
+
+    .caja {
+      position: absolute;
+      width: 150px;
+      height: 150px;
+      color: rgb(255, 255, 255);
+      font-family: sans-serif;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 5px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    /* Caja Roja - Fondo */
+    .caja-roja {
+      background-color: #e74c3c;
+      top: 20px;
+      left: 20px;
+      z-index: 1; /* Se sitúa en la capa inferior */
+    }
+
+    /* Caja Verde - Capa intermedia */
+    .caja-verde {
+      background-color: #2ecc71;
+      top: 50px;
+      left: 50px;
+      z-index: 2; /* Se sitúa por encima de la roja */
+    }
+
+    /* Caja Azul - Primer plano */
+    .caja-azul {
+      background-color: #3498db;
+      top: 80px;
+      left: 80px;
+      z-index: 3; /* Se sitúa en la capa superior de todas */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="contenedor">
+    <div class="caja caja-roja">Caja 1 (z: 1)</div>
+    <div class="caja caja-verde">Caja 2 (z: 2)</div>
+    <div class="caja caja-azul">Caja 3 (z: 3)</div>
+  </div>
+
+</body>
+</html>

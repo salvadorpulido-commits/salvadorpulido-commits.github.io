@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Obligatorio para que las Media Queries funcionen en móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Práctica de CSS</title>
+    <!-- Enlace a la hoja de estilos externa -->
+    <link rel="stylesheet" href="../css/resumenGeneral.css">
+</head>
+<body>
+
+    <!-- BLOQUE CABECERA (Flexbox horizontal) -->
+    <header class="navbar">
+        <div class="logo">MiProyectoCSS</div>
+        <nav class="menu">
+            <a href="#cajas">Cajas</a>
+            <a href="#tabla">Tabla</a>
+            <a href="#contacto" class="btn-nav">Contacto</a>
+        </nav>
+    </header>
+
+    <main class="contenedor-principal">
+
+        <!-- BLOQUE DE CAJAS FLEXIBLES (Tarjetas + Posicionamiento) -->
+        <section id="cajas" class="seccion-cajas">
+            <article class="caja">
+                <span class="etiqueta-nueva">Nuevo</span>
+                <h2>Caja Modelo 1</h2>
+                <p>Esta caja usa <strong>box-sizing: border-box</strong>, sombra exterior y bordes redondeados.</p>
+                <a href="#" class="btn">Ver detalles</a>
+            </article>
+
+            <article class="caja">
+                <h2>Caja Modelo 2</h2>
+                <p>Al pasar el ratón por encima, la tarjeta se eleva suavemente gracias a <strong>transition</strong>.</p>
+                <a href="#" class="btn btn-secundario">Explorar</a>
+            </article>
+
+            <article class="caja">
+                <h2>Caja Modelo 3</h2>
+                <p>En móviles se apilan en vertical (Mobile-First) y en pantallas grandes se colocan en fila.</p>
+                <a href="#" class="btn">Acceder</a>
+            </article>
+        </section>
+
+        <!-- BLOQUE DE TABLA CON ESTILOS CSS -->
+        <section id="tabla" class="seccion-tabla">
+            <h2>Resumen de Propiedades</h2>
+            <table class="tabla-datos">
+                <thead>
+                    <tr>
+                        <th>Propiedad</th>
+                        <th>Función principal</th>
+                        <th>Ejemplo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>display: flex</code></td>
+                        <td>Activa la distribución flexible en el contenedor padre</td>
+                        <td>Cabeceras y tarjetas</td>
+                    </tr>
+                    <tr>
+                        <td><code>box-sizing: border-box</code></td>
+                        <td>Incluye el padding y el borde dentro del ancho total</td>
+                        <td>Cajas y formularios</td>
+                    </tr>
+                    <tr>
+                        <td><code>border-collapse</code></td>
+                        <td>Une los bordes de las celdas de una tabla en uno solo</td>
+                        <td>Tablas limpias</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+</body>
+</html>

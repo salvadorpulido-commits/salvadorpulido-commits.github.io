@@ -1,0 +1,24 @@
+* {
+    box-sizing: border-box;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;  /* Permite que las tarjetas bajen de línea si no caben */
+    gap: 15px;        /* Separación tanto entre columnas como entre filas */
+    padding: 20px;
+    background-color: #eef2f6;
+}
+
+.tarjeta {
+    /* Crece (1), se encoge (1) y parte de un ancho mínimo ideal de 250px */
+    flex: 1 1 250px;
+    
+    background-color: #1f4e79;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
